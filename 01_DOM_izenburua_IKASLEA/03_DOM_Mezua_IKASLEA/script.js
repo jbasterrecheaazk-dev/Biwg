@@ -14,13 +14,13 @@ function Merakutsi() {
 function Mezkutatu() {
     console.log ('fff');
     //mezua.style.display = 'hidden';
-    mezua.classList.toggle = 'hidden';
+    mezua.style.visibility = 'hidden';
 };
 
 // 4. Botoiak eta funtzioak lotu.
 erakutsi.addEventListener( "click", function () {
-    Merakutsi(mezua);
+    Merakutsi();
 });
 ezkutatu.addEventListener( "click", function () {
-    Mezkutatu(mezua);
+    Mezkutatu();
 });

@@ -11,7 +11,7 @@ console.log(boton);
 function IzenburuaAldatu() {
     console.log(boton);
     //alert("Botoia sakatu da");
-    //izena.textContent = "Hola Mundo.";
+    izena.textContent = "Hola Mundo.";
     izena.style.color = "red";
 }
 
