@@ -15,7 +15,7 @@ function IzenburuaAldatu() {
     izena.style.color = "red";
 }
 
-// 4. Botoia sakatzean funtzioa exekutatzen dut. 
+// 4. Botoia sakatzean funtzioa exekutatzen dut.
 boton.addEventListener( "click", function () {
     IzenburuaAldatu();
 });
