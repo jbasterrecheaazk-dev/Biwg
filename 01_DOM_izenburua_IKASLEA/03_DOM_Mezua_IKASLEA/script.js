@@ -7,14 +7,14 @@ const mezua = document.getElementById('mezua');
 function Merakutsi() {
     console.log ('ggg');
     //mezua.classl.display = 'show';
-    mezua.style.visibility = 'visible';
+    mezua.style.display = 'block';
 };
 
 // 3. Mezua ezkutatzeko funtzioa.
 function Mezkutatu() {
     console.log ('fff');
     //mezua.style.display = 'hidden';
-    mezua.style.visibility = 'hidden';
+    mezua.style.display = 'none';
 };
 
 // 4. Botoiak eta funtzioak lotu.
