@@ -1,0 +1,55 @@
+*{
+    box-sizing:border-box
+}
+body{
+    margin:0;
+    padding:36px 16px;
+    background:#f4f7fb;
+    font-family:Arial,sans-serif;
+    color:#142b4b
+}
+.txartela{
+    max-width:850px;
+    margin:0 auto;
+    background:white;
+    border:1px solid #dce5ef;
+    border-radius:14px;
+    padding:60px 28px;
+    text-align:center
+}
+h1{
+    font-size:34px;
+    margin:0 0 26px
+}
+p{
+    font-size:20px;
+    margin-bottom:26px
+}
+#kontagailua{
+    font-size:64px;
+    font-weight:bold;
+    margin:22px 0;
+    color:#2458a6
+}
+.botoiak{
+    display:flex;
+    justify-content:center;
+    gap:14px;
+    flex-wrap:wrap
+}
+button{
+    font-size:20px;
+    background:#2458a6;
+    color:white;
+    border:0;
+    border-radius:9px;
+    padding:13px 24px;
+    cursor:pointer
+}
+button:hover{
+    background:#173e7b
+}
+button:focus-visible{
+    outline:3px solid #f4ad36;
+    outline-offset:3px
+}
