@@ -5,7 +5,7 @@ const emaitza = document.getElementById('emaitza');
 // 2. Botoia sakatzean exekutatuko den funtzioa.
 function TextuaImprimatu() {
     console.log ('ggg');
-    emaitza.textContent = izena;
+    emaitza.textContent = "Kaixo, " + izena.value + "!";
 };
 
 // 3. Botoiaren klik gertaera lotu.
