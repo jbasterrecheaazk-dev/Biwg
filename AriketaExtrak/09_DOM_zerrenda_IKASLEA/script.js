@@ -7,11 +7,13 @@ const zerrenda = document.getElementById('zerrenda');
 function ElementuaListatu() {
     //console.log ('ggg');
     //zerrenda.insertAdjacentElement(elementua);
-    if (elementua.textContent !== "") {
+    if (elementua.value !== "") {
         const li = document.createElement("li");
-        li.textContent = elementua;
+
+        li.value = elementua.value;
         zerrenda.appendChild(li);
-        elementua.textContent = "";
+        
+        elementua.value = "";
 
     // Hutsik badago, ez dugu elementurik gehituko.
     } else {
