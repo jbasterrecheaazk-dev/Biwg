@@ -30,7 +30,7 @@ p{
     display:flex;
     gap:10px;
     justify-content:center;
-    margin:22px 0
+    margin:22px 0;
 }
 input{
     min-width:0;
@@ -47,7 +47,8 @@ button{
     padding:12px 18px;
     border-radius:8px;
     font-size:16px;
-    cursor:pointer
+    cursor:pointer;
+    /*text-align: right;*/
 }
 button:hover{
     background:#17563f
