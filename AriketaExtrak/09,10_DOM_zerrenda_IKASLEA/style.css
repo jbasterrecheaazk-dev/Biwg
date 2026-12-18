@@ -53,12 +53,34 @@ button:hover{
     background:#17563f
 }
 ul{
-    text-align:left;
+    /*text-align:left;
     padding-left:26px
+    */
+    list-style:none;
+    padding:0;
+    text-align:left
+    
 }
 li{
-    padding:6px 0;
+    /*padding:6px 0;
     font-size:17px
+    */
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    border-bottom:1px solid #e1eae6;
+    padding:9px 0;
+    font-size:17px
+    
+}
+.ezabatu{
+    background:#a83838;
+    font-size:14px;
+    padding:8px 12px
+}
+.ezabatu:hover{
+    background:#812727
 }
 @media(max-width:420px){
     .sarrera{
