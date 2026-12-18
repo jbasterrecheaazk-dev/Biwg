@@ -10,7 +10,7 @@ function ElementuaListatu() {
     if (elementua.value !== "") {
         const li = document.createElement("li");
 
-        li.value = elementua.textContent;
+        li.textContent = elementua.value;
         zerrenda.appendChild(li);
         
         elementua.value = "";
