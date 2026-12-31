@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #edf5f1; font-family: Arial, sans-serif; color: #20372d; }
+.txartela { width: min(92%, 520px); background: white; border-radius: 18px; padding: 32px; text-align: center; box-shadow: 0 8px 28px #173b2920; }
+h1 { margin-top: 0; }
+button { border: 0; border-radius: 9px; padding: 12px 20px; background: #247a53; color: white; font-size: 16px; cursor: pointer; }
+button:hover { background: #185d3e; }
+ul { margin: 22px 0 0; padding: 0; list-style: none; text-align: left; }
+li { margin-top: 8px; padding: 11px 14px; border-radius: 8px; background: #eef7f1; }
